@@ -3658,3 +3658,346 @@ a {
     margin: 18px auto;
   }
 }
+
+/* =========================================
+   LIGHT MODE — WARM IVORY & CHAMPAGNE GOLD
+========================================= */
+
+:root {
+  --color-text: var(--color-ivory);
+}
+
+:root[data-theme="light"] {
+  --color-bg: #F5F1E9;
+  --color-bg-light: #EDE7DC;
+  --color-surface: #E9E4DA;
+  --color-ivory: #292722;
+  --color-gold: #94764D;
+  --color-gold-light: #A8895D;
+  --color-grey: #70695E;
+  --color-muted: #8A8174;
+  --color-text: #292722;
+
+  --border-subtle: rgba(75, 65, 50, 0.15);
+  --gold-glow: 0 0 35px rgba(148, 118, 77, 0.12);
+}
+
+/* Smooth theme transition */
+
+html,
+body,
+button,
+a,
+section,
+header,
+footer,
+article,
+input,
+textarea,
+.navbar,
+.mobile-nav,
+.featured-card,
+.project-card,
+.certification-card,
+.google-learning-card,
+.contact-form-container {
+  transition:
+    background-color 0.5s ease,
+    color 0.5s ease,
+    border-color 0.5s ease,
+    box-shadow 0.5s ease;
+}
+
+:root[data-theme="light"] html,
+:root[data-theme="light"] body {
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+/* Navigation */
+
+:root[data-theme="light"] .navbar {
+  background: rgba(245, 241, 233, 0.88);
+  border-color: rgba(148, 118, 77, 0.25);
+  box-shadow: 0 12px 40px rgba(60, 50, 35, 0.08);
+}
+
+:root[data-theme="light"] .mobile-nav {
+  background: rgba(245, 241, 233, 0.97);
+  border-color: var(--border-subtle);
+}
+
+:root[data-theme="light"] .nav-link:hover,
+:root[data-theme="light"] .nav-link.active,
+:root[data-theme="light"] .mobile-nav-link:hover,
+:root[data-theme="light"] .mobile-nav-link.active {
+  color: var(--color-gold);
+}
+
+/* Theme toggle button */
+
+.theme-toggle {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: var(--color-gold);
+  background: transparent;
+  border: 1px solid var(--border-subtle);
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background: rgba(185, 161, 122, 0.12);
+  border-color: var(--color-gold);
+  transform: rotate(12deg);
+}
+
+.mobile-theme-toggle {
+  width: 100%;
+  height: auto;
+  min-height: 45px;
+  justify-content: flex-start;
+  padding: 12px;
+  border-radius: 9px;
+  font-size: 0.9rem;
+}
+
+/* Main backgrounds */
+
+:root[data-theme="light"] .home-page,
+:root[data-theme="light"] .featured-projects,
+:root[data-theme="light"] .certifications-page,
+:root[data-theme="light"] .contact-page {
+  background-color: var(--color-bg);
+}
+
+/* Home visual */
+
+:root[data-theme="light"] .home-page {
+  background:
+    radial-gradient(
+      ellipse at 78% 48%,
+      rgba(148, 118, 77, 0.12),
+      transparent 38%
+    ),
+    var(--color-bg);
+}
+
+:root[data-theme="light"] .visual-core {
+  background: radial-gradient(
+    circle,
+    #D8C6A5 0%,
+    #E9DDC8 42%,
+    #F5F1E9 75%
+  );
+  box-shadow:
+    0 0 55px rgba(148, 118, 77, 0.18),
+    inset 0 0 35px rgba(148, 118, 77, 0.12);
+}
+
+:root[data-theme="light"] .core-center {
+  color: #80613A;
+}
+
+/* About and expertise */
+
+:root[data-theme="light"] .about-preview-decoration {
+  background:
+    radial-gradient(circle, rgba(148, 118, 77, 0.12), transparent 65%),
+    var(--color-bg-light);
+}
+
+:root[data-theme="light"] .expertise-preview {
+  background: #EDE7DC;
+}
+
+:root[data-theme="light"] .expertise-preview-card {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+:root[data-theme="light"] .expertise-preview-card:hover {
+  background: rgba(148, 118, 77, 0.08);
+}
+
+/* Project cards */
+
+:root[data-theme="light"] .featured-card,
+:root[data-theme="light"] .project-card,
+:root[data-theme="light"] .certification-card,
+:root[data-theme="light"] .google-learning-card,
+:root[data-theme="light"] .google-badge-card,
+:root[data-theme="light"] .hands-on-lab-card {
+  background: #EDE7DC;
+}
+
+:root[data-theme="light"] .featured-card:hover,
+:root[data-theme="light"] .project-card:hover,
+:root[data-theme="light"] .certification-card:hover {
+  background: #E7DECF;
+}
+
+/* Project and certification popups */
+
+:root[data-theme="light"] .project-detail-modal,
+:root[data-theme="light"] .certification-detail-modal {
+  background: #F5F1E9;
+  border-color: rgba(148, 118, 77, 0.4);
+}
+
+:root[data-theme="light"] .project-detail-overlay,
+:root[data-theme="light"] .certification-detail-overlay {
+  background: rgba(35, 31, 25, 0.45);
+}
+
+/* Contact form */
+
+:root[data-theme="light"] .contact-form-container {
+  background: #EDE7DC;
+}
+
+:root[data-theme="light"] .contact-field input,
+:root[data-theme="light"] .contact-field textarea {
+  background: #F5F1E9;
+  color: var(--color-text);
+}
+
+:root[data-theme="light"] .contact-field input:focus,
+:root[data-theme="light"] .contact-field textarea:focus {
+  background: #FFFFFF;
+}
+
+:root[data-theme="light"] .contact-link-card {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Buttons */
+
+:root[data-theme="light"] .primary-button,
+:root[data-theme="light"] .contact-submit {
+  color: #FFFFFF;
+}
+
+:root[data-theme="light"] .project-github-link:hover {
+  color: #FFFFFF;
+}
+
+/* Selection */
+
+:root[data-theme="light"] ::selection {
+  background: var(--color-gold);
+  color: #FFFFFF;
+}
+/* =========================================
+   PROJECT CASE STUDY — EDITORIAL STYLING
+========================================= */
+
+.case-study-subtitle {
+  color: var(--color-grey);
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+  margin-top: 10px;
+}
+
+.case-study-header {
+  margin-bottom: 28px;
+}
+
+.case-study-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 30px 0;
+}
+
+.case-study-metric {
+  padding: 20px 16px;
+  background: var(--color-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+}
+
+.case-study-metric strong {
+  display: block;
+  color: var(--color-gold);
+  font-size: 1.7rem;
+  margin-bottom: 7px;
+}
+
+.case-study-metric span {
+  color: var(--color-grey);
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+.case-study-index {
+  color: var(--color-gold);
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  margin-bottom: 12px;
+}
+
+.case-study-feature-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.case-study-feature {
+  padding: 16px 18px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  background: var(--color-surface);
+  color: var(--color-grey);
+  line-height: 1.7;
+}
+
+.case-study-engineering {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.case-study-engineering-card {
+  padding: 20px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  background: var(--color-surface);
+}
+
+.case-study-engineering-card h4 {
+  color: var(--color-ivory);
+  margin: 12px 0 8px;
+}
+
+.case-study-engineering-card p {
+  color: var(--color-grey);
+  font-size: 0.88rem;
+  line-height: 1.7;
+}
+
+.case-study-evaluation {
+  padding: 18px 20px;
+  margin-top: 18px;
+  border-left: 2px solid var(--color-gold);
+  background: var(--color-surface);
+  color: var(--color-grey);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+/* Responsive layout */
+@media (max-width: 640px) {
+  .case-study-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .case-study-engineering {
+    grid-template-columns: 1fr;
+  }
+}

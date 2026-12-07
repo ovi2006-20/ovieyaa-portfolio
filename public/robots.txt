@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ovieyaa-portfolio.vercel.app/sitemap.xml

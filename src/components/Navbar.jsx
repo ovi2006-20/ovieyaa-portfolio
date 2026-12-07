@@ -1,7 +1,8 @@
 
+
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Sun, Moon } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const navLinks = [
@@ -14,7 +15,7 @@ const navLinks = [
   { name: "Contact", path: "/contact" },
 ];
 
-function Navbar() {
+function Navbar({ theme, toggleTheme }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
@@ -40,6 +41,15 @@ function Navbar() {
             </NavLink>
           ))}
         </div>
+
+        <button
+          className="theme-toggle"
+          onClick={toggleTheme}
+          aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
+          title={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
+        >
+          {theme === "dark" ? <Sun size={19} /> : <Moon size={19} />}
+        </button>
 
         <button
           className="mobile-menu-button"
@@ -72,6 +82,16 @@ function Navbar() {
                 {link.name}
               </NavLink>
             ))}
+
+            <button
+              className="theme-toggle mobile-theme-toggle"
+              onClick={toggleTheme}
+            >
+              {theme === "dark" ? <Sun size={19} /> : <Moon size={19} />}
+              <span>
+                Switch to {theme === "dark" ? "Light" : "Dark"} Mode
+              </span>
+            </button>
           </motion.div>
         )}
       </AnimatePresence>
